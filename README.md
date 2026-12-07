@@ -1,2 +1,2 @@
 # mimar
-MIMAR releases: Windows installers and the web version
+Web version of MIMAR: https://monav26.github.io/mimar/
