@@ -2,7 +2,7 @@
 
 **Open Web App:** **[https://monav26.github.io/mimar/](https://monav26.github.io/mimar/)**
 
-`v1.54.2` · Browser PWA · Offline-Capable · Feet, Metric & Marla · Desktop, iPad & Mobile Touch
+`v1.55.0` · Browser PWA · Offline-Capable · Feet, Metric & Marla · Desktop, iPad & Mobile Touch
 
 **MIMAR** is a 2D/3D architectural floor-planning app made for Pakistan. Draw your plot and rooms in feet, metric, or marla, see and edit the building live in 3D, check plans against CDA, DHA, and LDA bylaws as you draw, auto-generate layouts, structure, and room furnishings, estimate quantities and construction costs, and export scaled drawings and CAD/BIM files—directly in your browser with no installation required.
 
@@ -17,7 +17,7 @@ Built for homeowners planning their own house as well as architects and draftsme
 - **Wall Cladding:** Apply stone, marble, granite, brick/ceramic/porcelain tiles, terracotta panels, ACP, spandrel glass, wood/WPC, or textured plaster to any wall face (or all exterior walls at once), cut around openings in 3D/elevations, setback-checked, and included in DXF, IFC, and cost estimates.
 - **Curves & Geometry:** Draw arcs (ends + bend, 3-point, centre, tangent), circles, ovals, freeform curves, rounded rectangles, curved paths/driveways, curved slab/plot edges, and curved or spiral stairs.
 - **Multi-Storey & Roofs:** Unlimited floors with custom heights, basements with retaining walls, ground + lawn level with automatic or custom plinth, mumty, slabs with voids, and pitched roofs (hip, gable, shed, flat) with skylights and dormers.
-- **Precision Controls:** AutoCAD-style snapping (endpoints, midpoints, faces, corners, crossings, perpendiculars, building line, grid), live associative dimensions, typed input (`12' 6"`, `3.5 m`, `@x,y`, `length<angle`), AutoCAD aliases (`CO`, `RO`, `TR`, `EX`, `MI`, `SC`, `FIL`…), modify tools, grips, layers, groups, components, and full undo/redo.
+- **Precision Controls & Layer Categories:** AutoCAD-style snapping (endpoints, midpoints, faces, corners, crossings, perpendiculars, building line, grid), live associative dimensions, typed input (`12' 6"`, `3.5 m`, `@x,y`, `length<angle`), AutoCAD aliases (`CO`, `RO`, `TR`, `EX`, `MI`, `SC`, `FIL`…), modify tools, grips, groups, components, full undo/redo, and **grouped layer categories** (**Architecture**, **Structure**, **Services**, and **Furnishes**) so you can hide/show or lock/unlock an entire category or individual layers underneath.
 
 ### Live 3D Modeling & Split View
 - **Build & Edit in 3D:** Every drafting tool works directly in 3D with a SketchUp-style camera, standard orthographic/isometric views, materials/textures, and real-time sun and shadows for any date and time.
