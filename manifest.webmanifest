@@ -1,0 +1,16 @@
+{
+  "name": "MIMAR",
+  "short_name": "MIMAR",
+  "description": "Free offline-capable 2D/3D architectural planner for Pakistan: draw in feet, metric and marla, check CDA/DHA/LDA bylaws live, auto-layout, auto-furnish and generate structure, estimate cost, and export PDF, DXF, IFC and 3D.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF8F3",
+  "theme_color": "#A63D26",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
