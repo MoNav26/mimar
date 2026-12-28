@@ -1,7 +1,10 @@
 <!doctype html>
 <html>
   <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; font-src &#39;self&#39;; connect-src &#39;self&#39; https://overpass-api.de https://s3.amazonaws.com; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;none&#39;">
+<!-- MOS-SEC -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://overpass-api.de https://s3.amazonaws.com https://abacus.jasoncameron.dev; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- /MOS-SEC -->
 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -78,7 +81,7 @@
 #mos-support-pill:hover,#mos-support-pill:focus-visible{opacity:1;background:rgba(255,180,58,.28);color:#fff8e8;border-color:#ffb43a;transform:translateY(-1px);outline:none}
 @media(max-width:520px){#mos-arcade-pill{bottom:8px;left:8px;padding:5px 9px;font-size:10px}#mos-support-pill{bottom:8px;left:112px;padding:5px 9px;font-size:10px}}
 </style>
-<a id="mos-support-pill" href="https://naveed62.gumroad.com/l/tfftjm" target="_blank" rel="noopener" title="Support Mo's Arcade on Gumroad" aria-label="Support Mo's Arcade on Gumroad">&#9733; Support &nearr;</a>
+<a id="mos-support-pill" href="https://naveed62.gumroad.com/l/tfftjm" target="_blank" rel="noopener noreferrer" title="Support Mo's Arcade on Gumroad" aria-label="Support Mo's Arcade on Gumroad">&#9733; Support &nearr;</a>
 <!-- /MOS-SUPPORT-BADGE -->
 
 <!-- MOS-VISITS-BADGE -->
